@@ -1,0 +1,29 @@
+{
+  "name": "support-forge-ai-readiness",
+  "displayName": "Support Forge AI Readiness",
+  "version": "0.1.0",
+  "description": "Find out whether your small business is ready for AI and what to do first. Six skills: an AI readiness assessment, a tech stack audit, an AI governance check with a starter AI use policy, an SOP builder, a lead qualifier, and an invoice builder. Works from conversation and pasted documents. No connectors, scripts, or data collection.",
+  "author": {
+    "name": "Support Forge LLC",
+    "url": "https://support-forge.com"
+  },
+  "homepage": "https://support-forge.com",
+  "repository": "https://github.com/PerryB-GIT/support-forge-ai-readiness",
+  "license": "MIT",
+  "keywords": [
+    "small-business",
+    "smb",
+    "ai-readiness",
+    "ai-governance",
+    "ai-policy",
+    "assessment",
+    "sop",
+    "operations",
+    "leads",
+    "invoices"
+  ],
+  "icon": "./.claude-plugin/icon.png",
+  "supportUrl": "https://support-forge.com/contact",
+  "privacyPolicyUrl": "https://support-forge.com/privacy",
+  "termsOfServiceUrl": "https://support-forge.com/terms"
+}
