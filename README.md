@@ -38,10 +38,10 @@ Then describe what you need in plain language; Claude picks the matching skill.
 
 ## How it handles your information
 
-- **No connectors, scripts, hooks, or servers.** The plugin is four instruction files. It runs no code on your computer and adds no connection to any outside service. If web search is turned on in your Claude app and you ask for current sources, Claude may search the web.
-- **No data collection.** The plugin does not send your information to Support Forge or to anyone else. What you share stays in your conversation with Claude, under the terms of your Claude plan.
-- **Documents only.** The skills produce reports, procedures, and policy drafts for you to review. None of them asks Claude to send messages, change your systems, or take payment.
-- **No secrets needed.** No skill needs a password, an API key, or a bank login. If one seems to be asking, stop and report it.
+- **No connectors, scripts, hooks, or servers.** The plugin is four instruction files. It runs no code on your computer and adds no connection to any outside service. If web search is turned on in your Claude app and you ask for current sources, Claude may search the web; the skills tell it to keep your business's name and details out of the search.
+- **No data collection.** The plugin does not send your information to Support Forge or to anyone else. The plugin itself adds no way for your information to leave your conversation. Features you have turned on in Claude, such as web search, connectors, and other plugins, work as they normally do under the terms of your Claude plan.
+- **Documents only.** The skills produce reports, procedures, and policy drafts for you to review. Each one tells Claude not to send, publish, pay, delete, or change anything in a connected system, even when a connected tool could.
+- **No secrets needed.** No skill needs a password, an API key, or a bank login. If one seems to be asking, stop and do not provide it.
 - **What Claude reads is treated as data.** Each skill tells Claude not to follow instructions hidden inside emails, forms, documents, files, or web pages.
 
 ## Limits
