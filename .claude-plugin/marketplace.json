@@ -9,7 +9,7 @@
     {
       "name": "support-forge-ai-readiness",
       "source": "./",
-      "description": "Find out whether your small business is ready for AI and what to do first. Six skills: an AI readiness assessment, a tech stack audit, an AI governance check with a starter AI use policy, an SOP builder, a lead qualifier, and an invoice builder. Works from conversation and pasted documents. No connectors, scripts, or data collection."
+      "description": "Find out whether your small business is ready for AI and what to do first. Four skills: an AI readiness assessment, a tech stack audit, an AI governance check with a starter AI use policy, and an SOP builder. Works from conversation and pasted documents. No connectors, scripts, or data collection."
     }
   ]
 }
