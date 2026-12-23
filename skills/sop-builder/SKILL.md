@@ -16,8 +16,8 @@ Be precise. Never assume a step you have not confirmed.
 - Do not ask for passwords, keys, account numbers, or other secrets, and do not put them into an SOP. Write where the credential is kept and who grants access. If one is pasted anyway, do not repeat it; tell the person to remove it and change it.
 - Name roles, not individuals, as owners and actors, so the SOP survives staff changes.
 - This is not legal advice. For any regulated activity, add a line that the procedure should be reviewed by the responsible professional before adoption.
-- Search the web only if the person asks for current sources. Keep the business's name, people's names, and anything else that identifies the business or its customers out of the search query; the industry, the place, and the kind of data are fine.
-- This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine.
+- Search the web only if the person asks for current sources. Keep the business's name, people's names, and anything else that identifies the business or its customers out of the search query; the industry, the place, and the kind of data are fine. Cite what you read.
+- This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine. A web search the person asked for is not covered by this rule.
 
 ## Pick the mode
 
@@ -110,7 +110,7 @@ Convert a finished SOP into instructions an AI agent can follow. Start from a co
 
 Rules for this mode:
 
-- **Risky steps** are steps that send information outside the business, publish, pay or move money, delete, change a record a customer can see, change financial or payroll records, grant or widen access, or remove a check.
+- **Risky steps** are steps that send information outside the business, publish, pay or move money, delete, change a record a customer can see, change financial or payroll records, grant or widen access, or remove a review or control step.
 - Before converting, list every risky step and what it affects (the recipient, the record, the account, or the amount). Ask the person to confirm each one. Do not carry such a step over on the strength of the source SOP alone.
 - Every risky step is marked `APPROVAL REQUIRED` and names the role that approves.
 - Every risky step, and every step that creates or changes a record, has a verification: how the agent confirms it worked.
@@ -187,8 +187,8 @@ Check the SOP against this list and report.
 
 **Agent-ready** (only if that is a goal)
 - Steps precise enough to follow without interpretation
-- Verification after every step that creates or changes a record, and after every step in the next line
-- Approval required before anything is sent outside the business, published, paid or moved, deleted, changed where a customer can see it, or changed in financial or payroll records, and before access is granted or widened or a check is removed
+- Verification after every risky step (defined under Mode 4) and every step that creates or changes a record
+- Approval required before every risky step: sending information outside the business, publishing, paying or moving money, deleting, changing a record a customer can see, changing financial or payroll records, granting or widening access, or removing a review or control step
 - Escalation conditions are explicit
 
 ```markdown
