@@ -28,7 +28,7 @@ Ask, in one message:
 1. What does the business do, and roughly how many people work there?
 2. What prompted this? (curiosity, a specific problem, pressure from customers or competitors)
 3. Which AI tools, if any, are people already using, officially or not?
-4. Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)
+4. Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that the owner or staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)
 
 Skip anything already answered in this conversation.
 

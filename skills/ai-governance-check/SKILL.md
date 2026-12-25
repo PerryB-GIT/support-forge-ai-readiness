@@ -24,7 +24,7 @@ Assume the person is the owner or a manager. If they say they are advising a cli
 
 Ask: "Walk me through every place AI touches the business, including tools staff signed up for on their own."
 
-Then ask: "Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)"
+Then ask: "Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that the owner or staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)"
 
 Skip either question if it was already answered in this conversation. Staff payroll and ID records do not change the answer to the second question. Where the business has employees, the report says under Area 3 that those records should stay out of AI tools.
 

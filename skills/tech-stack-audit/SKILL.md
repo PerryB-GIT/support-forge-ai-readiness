@@ -41,7 +41,7 @@ Ask one group at a time. Probe where the pain is real; skip what does not apply 
 - What result in six months would make this clearly worth it?
 
 **Constraints** (always cover before recommending)
-- Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)
+- Does the business hold regulated or sensitive customer data: health records; bank, tax or other financial account details; Social Security or other government ID numbers; legal case files; records about children; or payment card numbers that the owner or staff write down, store, or key in themselves, including ones taken over the phone? (Ordinary invoices, order history, and contact details do not count. Card payments where the card is tapped, inserted, or swiped on a card reader, or the customer enters it on a payment provider's checkout page, do not count.)
 - Which tools are not up for replacement?
 - A rough budget range and who approves new software.
 - How many hours a week can someone give to setup and upkeep?
@@ -92,7 +92,7 @@ Custom accounting sync:   Payoff 4, Complexity 5 -> 0.8
 Email triage goes first.
 ```
 
-Priority gives a starting order, not the final word. Do not let an item with Payoff 1 or 2 outrank one with Payoff 4 or 5. Quick wins are items with Payoff 1 or 2 and Complexity 1 or 2, not counting any item scored 1 for lack of a figure: list them separately. If every item has Payoff 1 or 2, there are no quick wins: rank all of them as the top opportunities and write "None" under Quick wins. Break ties in favor of the option with a human review step and the option that touches less sensitive data. The recommended first project is the highest-ranked opportunity that fits the budget and weekly hours the person gave; say so plainly if a higher-ranked one exceeds them. Quick wins can run alongside it.
+Priority gives a starting order, not the final word. Do not let an item with Payoff 1 or 2 outrank one with Payoff 4 or 5. Quick wins are items with Payoff 1 or 2 and Complexity 1 or 2, not counting any item scored 1 for lack of a figure: list them separately. If every item has Payoff 1 or 2, there are no quick wins: rank all of them as the top opportunities and write "None" under Quick wins. Break ties in favor of the option with a human review step and the option that touches less sensitive data. The recommended first project is the highest-ranked opportunity that fits the budget and weekly hours the person gave; say so plainly if a higher-ranked one exceeds them. Quick wins can run alongside it. If none fits, recommend the quick wins first, if there are any, and say what would have to change for the top-ranked opportunity to fit.
 
 ## Step 4: Check for blockers
 
