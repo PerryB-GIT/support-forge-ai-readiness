@@ -20,7 +20,7 @@
     "sop",
     "operations"
   ],
-  "icon": "./.claude-plugin/icon.png",
+  "icon": "./icon.png",
   "supportUrl": "https://support-forge.com/contact",
   "privacyPolicyUrl": "https://support-forge.com/privacy",
   "termsOfServiceUrl": "https://support-forge.com/terms"
