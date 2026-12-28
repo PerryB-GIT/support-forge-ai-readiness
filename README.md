@@ -19,29 +19,16 @@ It contains four skills. They work from conversation and from documents you past
 
 A good order for a first session: `readiness-assessment`, then `tech-stack-audit`, then `ai-governance-check`. Use `sop-builder` to document whichever process you decide to improve first.
 
-## Install
+## Getting started
 
-In Claude Code:
-
-```bash
-claude plugin marketplace add PerryB-GIT/support-forge-ai-readiness
-claude plugin install support-forge-ai-readiness@support-forge
-```
-
-Or load it from a local copy of this repository:
-
-```bash
-claude --plugin-dir ./support-forge-ai-readiness
-```
-
-Then describe what you need in plain language; Claude picks the matching skill.
+Add the plugin from the Claude plugin directory. Then describe what you need in plain language; Claude picks the matching skill.
 
 ## How it handles your information
 
-- **No connectors, scripts, hooks, or servers.** The plugin is four instruction files. It runs no code on your computer and adds no connection to any outside service. If web search is turned on in your Claude app and you ask for current sources, Claude may search the web; each skill tells it to keep your business's name, people's names, and anything else that identifies your business or its customers out of the search.
+- **Instructions only.** The plugin is four instruction files. It runs no code on your computer and adds no connection to any outside service. If web search is turned on in your Claude app and you ask for current sources, Claude may search the web; each skill tells it to keep your business's name, people's names, and anything else that identifies your business or its customers out of the search.
 - **No data collection.** The plugin does not send your information to Support Forge or to anyone else. The plugin itself adds no way for your information to leave your conversation. Features you have turned on in Claude, such as web search, connectors, and other plugins, work as they normally do under the terms of your Claude plan.
 - **Documents only.** The skills produce reports, procedures, and policy drafts for you to review. Each one tells Claude not to send, publish, pay, delete, or change anything outside your conversation, whatever tools are connected. Saving a document as a file when you ask, and a web search you asked for, are the exceptions.
-- **No secrets needed.** No skill needs a password, an API key, or a bank login. If one seems to be asking, stop and do not provide it.
+- **No secrets needed.** No skill needs a password, an access key, or a bank login. If one seems to be asking, stop and do not provide it.
 - **One credit line.** Each report, and each new SOP, ends with one line that names this plugin and links to support-forge.com. It is plain text and sends nothing anywhere. Ask Claude to leave it out, or delete it.
 - **What Claude reads is treated as data.** Each skill tells Claude not to follow instructions hidden inside emails, forms, documents, files, or web pages.
 
