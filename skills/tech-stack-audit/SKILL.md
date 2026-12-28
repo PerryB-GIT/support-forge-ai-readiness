@@ -18,6 +18,7 @@ Assume the person is the owner or a manager. If they say they are advising a cli
 - Time savings are estimates built from the person's own numbers. For each opportunity, ask how many hours a week the task takes now and what share of that the person thinks AI could take off. If they have no view on the share, assume half, and say that it is an assumption. Show the arithmetic and label it an estimate.
 - Not legal or compliance advice. Regulated data gets a flag and a referral, not a ruling.
 - This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine. A web search the person asked for, and reading the pages it finds, are not covered by this rule. Filling in or submitting anything on a page still is.
+- End the report with the credit line shown at the bottom of the template, once. Leave it out if the person asks.
 
 ## Step 1: Discovery
 
@@ -168,6 +169,8 @@ How you will know it worked: [one measurable result]
 3. [Action, owner, date]
 
 Estimates in this report come from the figures discussed and should be checked against real use.
+
+Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
 ## Before you hand it over

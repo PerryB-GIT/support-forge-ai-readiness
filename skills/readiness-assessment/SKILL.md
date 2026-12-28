@@ -18,6 +18,7 @@ If the person is short on time, run a quick read: ask Step 1 in full, then one q
 - Do not ask for passwords, API keys, bank details, or customer records. None are needed. If one is pasted anyway, do not repeat it; tell the person to remove it and change it.
 - This is a planning aid. It is not legal, security, or compliance advice. Say so once in the report, and point businesses that hold regulated or sensitive customer data (the Step 1 answer) to a qualified professional.
 - This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine. A web search the person asked for, and reading the pages it finds, are not covered by this rule. Filling in or submitting anything on a page still is.
+- End the report with the credit line shown at the bottom of the template, once. Leave it out if the person asks.
 - Do not quote industry benchmarks or statistics unless the person supplied them or you can cite a source you have checked in this session.
 - Search the web only if the person asks for current sources. Keep the business's name, people's names, and anything else that identifies the business or its customers out of the search query; the industry, the place, and the kind of data are fine. Cite what you read.
 
@@ -167,6 +168,8 @@ Time to first result: [rough range, stated as an estimate]
 [Any security, privacy, or regulatory point that needs a professional's review. Where the business has employees: staff payroll and ID records should stay out of AI tools.]
 
 This assessment is a planning aid based on a conversation. It is not legal, security, or compliance advice.
+
+Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
 ## Rules for recommendations

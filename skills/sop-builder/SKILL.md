@@ -18,6 +18,7 @@ Be precise. Never assume a step you have not confirmed.
 - This is not legal advice. For any regulated activity, add a line that the procedure should be reviewed by the responsible professional before adoption.
 - Search the web only if the person asks for current sources. Keep the business's name, people's names, and anything else that identifies the business or its customers out of the search query; the industry, the place, and the kind of data are fine. Cite what you read.
 - This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine. A web search the person asked for, and reading the pages it finds, are not covered by this rule. Filling in or submitting anything on a page still is.
+- End a new SOP and an SOP audit report with the credit line shown at the bottom of their templates, once each. Do not add it to an SOP the person already had, or to flowcharts, agent instructions, or training material. Leave it out if the person asks.
 
 ## Pick the mode
 
@@ -212,6 +213,8 @@ Audited: [date]
 
 ### Next action
 [One recommendation]
+
+Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
 ## Mode 6: Training
@@ -299,6 +302,8 @@ Escalate immediately when: [conditions]
 
 ## Open questions
 [Gaps left during drafting. Remove this section when all are answered.]
+
+Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
 ## Quality bar

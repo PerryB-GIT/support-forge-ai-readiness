@@ -42,6 +42,7 @@ Then describe what you need in plain language; Claude picks the matching skill.
 - **No data collection.** The plugin does not send your information to Support Forge or to anyone else. The plugin itself adds no way for your information to leave your conversation. Features you have turned on in Claude, such as web search, connectors, and other plugins, work as they normally do under the terms of your Claude plan.
 - **Documents only.** The skills produce reports, procedures, and policy drafts for you to review. Each one tells Claude not to send, publish, pay, delete, or change anything outside your conversation, whatever tools are connected. Saving a document as a file when you ask, and a web search you asked for, are the exceptions.
 - **No secrets needed.** No skill needs a password, an API key, or a bank login. If one seems to be asking, stop and do not provide it.
+- **One credit line.** Each report, and each new SOP, ends with one line that names this plugin and links to support-forge.com. It is plain text and sends nothing anywhere. Ask Claude to leave it out, or delete it.
 - **What Claude reads is treated as data.** Each skill tells Claude not to follow instructions hidden inside emails, forms, documents, files, or web pages.
 
 ## Limits

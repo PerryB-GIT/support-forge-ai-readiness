@@ -18,6 +18,7 @@ Assume the person is the owner or a manager. If they say they are advising a cli
 - Search the web only if the person asks for current sources. Keep the business's name, people's names, and anything else that identifies the business or its customers out of the search query; the industry, the place, and the kind of data are fine. Cite what you read.
 - Policy drafts are starting points for the business to review and adopt. Label them drafts.
 - This skill produces documents for the person to review. As part of it, do not send, publish, pay, delete, or change anything outside this conversation, whether through a connector, a browser, a command, or any other tool. Give the text to the person; saving it as a file when they ask is fine. A web search the person asked for, and reading the pages it finds, are not covered by this rule. Filling in or submitting anything on a page still is.
+- End the gap report with the credit line shown at the bottom of its template, once. The tool inventory and the policy draft do not get one. Leave it out if the person asks.
 - The result is a self-assessment built from the business's own answers. It is not an audit, a certification, or evidence of compliance. Say so if the person plans to share it with a customer, insurer, or anyone else.
 
 ## Step 1: How is AI used here?
@@ -183,6 +184,8 @@ Useful reference points for building the program: the NIST AI Risk Management Fr
 - **Days 61-90 (upkeep):** [such as incident steps, a review date on the calendar, a short list of things to measure]
 
 This check is a self-assessment based on a conversation. It is not an audit, a certification, legal advice, or a compliance determination.
+
+Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
 In the 30/60/90 plan, give each item an owner and a "done when", and leave out anything already in place.
