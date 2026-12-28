@@ -214,6 +214,8 @@ Audited: [date]
 ### Next action
 [One recommendation]
 
+---
+
 Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
@@ -302,6 +304,8 @@ Escalate immediately when: [conditions]
 
 ## Open questions
 [Gaps left during drafting. Remove this section when all are answered.]
+
+---
 
 Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```

@@ -169,6 +169,8 @@ Time to first result: [rough range, stated as an estimate]
 
 This assessment is a planning aid based on a conversation. It is not legal, security, or compliance advice.
 
+---
+
 Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 

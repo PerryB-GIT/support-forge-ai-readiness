@@ -170,6 +170,8 @@ How you will know it worked: [one measurable result]
 
 Estimates in this report come from the figures discussed and should be checked against real use.
 
+---
+
 Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 

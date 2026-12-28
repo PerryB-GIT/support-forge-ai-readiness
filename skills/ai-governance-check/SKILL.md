@@ -185,6 +185,8 @@ Useful reference points for building the program: the NIST AI Risk Management Fr
 
 This check is a self-assessment based on a conversation. It is not an audit, a certification, legal advice, or a compliance determination.
 
+---
+
 Prepared with the Support Forge AI Readiness plugin. https://support-forge.com
 ```
 
