@@ -1,7 +1,7 @@
 {
   "name": "support-forge-ai-readiness",
   "displayName": "Support Forge AI Readiness",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find out whether your small business is ready for AI and what to do first. Four skills: an AI readiness assessment, a tech stack audit, an AI governance check with a starter AI use policy, and an SOP builder. Works from conversation and pasted documents. No connectors, scripts, or data collection.",
   "author": {
     "name": "Support Forge LLC",
@@ -20,7 +20,7 @@
     "sop",
     "operations"
   ],
-  "icon": "./icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "supportUrl": "https://support-forge.com/contact",
   "privacyPolicyUrl": "https://support-forge.com/privacy",
   "termsOfServiceUrl": "https://support-forge.com/terms"
